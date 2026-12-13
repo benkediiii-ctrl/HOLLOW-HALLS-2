@@ -1,0 +1,6 @@
+# This project is a plain static site (index.html + assets), not a Hugo site.
+# Override the dashboard's "hugo" build command and "public" publish directory
+# so Netlify serves the repository root as-is.
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "."
